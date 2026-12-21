@@ -1,0 +1,1 @@
+public record CategoriaRegistro(char Codigo, string Nombre);

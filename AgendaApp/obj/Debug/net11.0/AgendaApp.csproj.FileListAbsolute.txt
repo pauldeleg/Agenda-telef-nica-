@@ -14,3 +14,4 @@ C:\Users\Usuario\Agenda Telefonica\AgendaApp\obj\Debug\net11.0\AgendaApp.pdb
 C:\Users\Usuario\Agenda Telefonica\AgendaApp\obj\Debug\net11.0\AgendaApp.genruntimeconfig.cache
 C:\Users\Usuario\Agenda Telefonica\AgendaApp\obj\Debug\net11.0\ref\AgendaApp.dll
 C:\Users\Usuario\Agenda Telefonica\AgendaApp\obj\Debug\net11.0\AgendaApp.csproj.Up2Date
+C:\Users\Usuario\Agenda Telefonica\AgendaApp\obj\Debug\net11.0\AgendaApp.sourcelink.json
